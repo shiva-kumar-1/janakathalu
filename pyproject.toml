@@ -1,0 +1,24 @@
+[project]
+name = "janakathalu"
+version = "1.1.0"
+description = "Feature story modules for Streamlit app: audio recording, speech-to-text, translation, and story generation."
+authors = [
+    { name = "Shiva Kumar", gitlabid = "shivakumar1@gitlab" },
+    { name = "Asma Begum", gitlabid = "AsmaBegum7@gitlab" },
+    { name = "Sameeksha", gitlabid = "Sameeksha10@gitlab" },
+    { name = "Srujana", gitlabid = "Srujana.V@gitlab" },
+    { name = "Yashonandan", gitlabid = "Yash2006@gitlab" }
+]
+
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.49.1",
+    "sounddevice>=0.4.6",
+    "SpeechRecognition>=3.10.0",
+    "huggingface-hub>=0.34.4",
+    "pyaudio>=0.2.14"
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
